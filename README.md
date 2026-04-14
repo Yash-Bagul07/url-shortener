@@ -51,7 +51,7 @@ Click the image below to watch the demo:
 
 ### 1. Clone the Repository:
 ```bash
-git clone https://github.com/Vedantk1919/url-shortener.git
+git clone https://github.com/Yash-Bagul07/url-shortener.git
 cd url-shortener
 ```
 
